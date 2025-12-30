@@ -1,0 +1,37 @@
+open backend folder
+go to terminal
+in terminal type npm init -y
+
+this is mern stak ecommerce application so install express js
+
+to install express js in terminal type npm i express
+
+after that install nodemon in terminal type npm i nodemon -D
+
+install dcript password npm i bcryptjs
+
+to send otp through email to user confirmation install npm i jsonwebtoken
+
+to send email install npm i nodemailer
+
+in packgejson file 
+"tyoe": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+
+after that install .env for enviornment variables =>.... npm i dotenv
+after that install mongos for connect mongo DB =>...  npm i mongoose
+
+my db name "DB_URL=mongodb://localhost:27017/rmcEcommerce"
+
+---------------------------------
+Model           -> Database Design
+View            -> Web Page Frontend
+Controller      -> client (frontend) TO Backend
+
+create folder named model/User.js
+create schema in User.js file
+
+create folder for router
